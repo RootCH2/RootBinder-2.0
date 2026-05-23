@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RootBinder v2.0 | Premium Windows Dropper</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Splash Screen -->
+    <div id="splash-screen">
+        <div class="splash-content">
+            <div class="hexagon-container">
+                <div class="hexagon">
+                    <i class="fa-solid fa-cube logo-icon"></i>
+                </div>
+            </div>
+            <div class="typewriter-container">
+                <h1 id="typewriter-text"></h1>
+            </div>
+            <div class="loading-bar-container">
+                <div class="loading-bar"></div>
+            </div>
+            <p class="status-text">INITIALIZING CORE MODULES...</p>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden initially) -->
+    <main id="main-content" style="display: none;">
+        <!-- Particles Background -->
+        <div id="particles-js"></div>
+
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-cube text-neon"></i> <span class="text-neon">Root</span>Binder <span class="version">v2.0</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#modules">Modules</a></li>
+                <li><a href="#advanced">Advanced</a></li>
+                <li><a href="https://files.catbox.moe/q7yv3a.rar" class="btn-primary"><i class="fa-solid fa-download"></i> Download</a></li>
+            </ul>
+        </nav>
+
+        <header class="hero">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="Advanced File Binder & Dropper">Advanced File Binder & Dropper</h1>
+                <p class="subtitle">The ultimate stealth utility for Windows, engineered in C# .NET 4.8.</p>
+                
+                <div class="hero-buttons">
+                    <a href="https://files.catbox.moe/q7yv3a.rar" class="btn-primary" style="margin-right: 15px;"><i class="fa-solid fa-download"></i> Download</a>
+                    <a href="#features" class="btn-outline">Explore Capabilities</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="ui-image-container">
+                    <img src="assets/app-screenshot.png" alt="RootBinder v2.0 Interface" class="app-screenshot">
+                </div>
+            </div>
+        </header>
+
+        <section id="features" class="section">
+            <h2 class="section-title"><span class="text-neon">01.</span> Core Binding & Stealth</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Dynamic Code Compilation</h3>
+                    <p>Dynamically writes and compiles a brand new C# stub executable at runtime using CodeDom. No simple appending.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-key"></i></div>
+                    <h3>AES-256 Encryption</h3>
+                    <p>Military-grade AES encryption for all embedded files, preventing static analysis and AV signature detections.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-memory"></i></div>
+                    <h3>In-Memory Decryption</h3>
+                    <p>Decrypts payloads on-the-fly and executes them seamlessly, minimizing disk footprint during the critical phase.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-ghost"></i></div>
+                    <h3>Execution Control</h3>
+                    <p>Run normally, RunOnce, or completely Hidden. Control exact drop locations (%Temp%, %AppData%, etc).</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="modules" class="section bg-darker">
+            <h2 class="section-title"><span class="text-neon">02.</span> Built-In Modules</h2>
+            <div class="module-showcase">
+                <div class="module-info">
+                    <div class="module-item active" data-target="pumper">
+                        <h3><i class="fa-solid fa-weight-hanging"></i> Pumper (File Inflater)</h3>
+                        <p>Bypass cloud scanners and size-limited AV engines by artificially inflating your executable with random data or null bytes up to GBs.</p>
+                    </div>
+                    <div class="module-item" data-target="icon">
+                        <h3><i class="fa-solid fa-icons"></i> Icon Changer</h3>
+                        <p>Native Win32 API integration to clone icons from legitimate apps or assign custom .ico files to blend in perfectly.</p>
+                    </div>
+                    <div class="module-item" data-target="spoofer">
+                        <h3><i class="fa-solid fa-fingerprint"></i> Assembly Spoofer</h3>
+                        <p>Fake metadata (Title, Copyright, Version) or clone it directly from trusted applications like chrome.exe.</p>
+                    </div>
+                </div>
+                <div class="module-visuals">
+                    <div class="visual-box" id="visual-pumper">
+                        <div class="file-size-anim">
+                            <span class="size-text">1.2 MB</span>
+                            <i class="fa-solid fa-arrow-right text-neon"></i>
+                            <span class="size-text text-neon glow">450.0 MB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="advanced" class="section">
+            <h2 class="section-title"><span class="text-neon">03.</span> Advanced Runtime Evasion</h2>
+            <div class="grid-container">
+                <div class="card border-neon">
+                    <div class="card-icon"><i class="fa-solid fa-bug-slash"></i></div>
+                    <h3>Anti-Analysis</h3>
+                    <p>Detects Virtual Machines, Sandboxes, and attached debuggers. Self-terminates instantly to prevent reverse engineering.</p>
+                </div>
+                <div class="card border-neon">
+                    <div class="card-icon"><i class="fa-solid fa-clock"></i></div>
+                    <h3>Execution Delay</h3>
+                    <p>Configurable sleep timers to wait out automated behavioral analysis engines before detonating.</p>
+                </div>
+                <div class="card border-neon">
+                    <div class="card-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <h3>Fake Error Messages</h3>
+                    <p>Display customizable fake crashes (e.g., "Missing MSVCP140.dll") while silently executing payloads.</p>
+                </div>
+                <div class="card border-neon">
+                    <div class="card-icon"><i class="fa-solid fa-shield"></i></div>
+                    <h3>Persistence & Privilege</h3>
+                    <p>Automatic WD exclusions, Registry/Task persistence, Mutex support, and Admin privilege requests.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-cube text-neon"></i> <span class="text-neon">Root</span>Binder
+                </div>
+                <p class="disclaimer">RootBinder v2.0 is an advanced red-teaming and security testing utility. By proceeding, you agree to use this software only in environments where you have explicit authorization.</p>
+                <div class="social-links">
+                    <a href="https://t.me/iqq34" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="https://discord.gg/7dUaghWQxZ" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Particles.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
